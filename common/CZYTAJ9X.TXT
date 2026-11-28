@@ -1,0 +1,89 @@
+**** Czytaj to - Polski, Windows CE ****
+
+Koncentracja 1.0
+Autor: PeCeT_full
+Strona WWW: https://www.pecetfull.pl/pl
+Copyright © by PeCeT_full 2026. Koncentracja jest publikowana na zasadach licencji MIT. Wiêcej informacji mo¿na uzyskaæ zapoznaj¹c siê z plikiem Licence.txt do³¹czonym do aplikacji (polskie t³umaczenie licencji MIT: http://web.archive.org/web/20140801205530/http://blaszyk-jarosinski.pl/wp-content/uploads/2008/05/licencja-mit-tlumaczenie.pdf).
+Ten produkt zawiera program CWSDPMI autorstwa CW Sandmanna na licencji GPL-2.0-lub-wy¿szej. Dystrybucjê kodu Ÿród³owego mo¿na odnaleŸæ na stronie: https://sandmann.dotster.com/cwsdpmi/ albo pobraæ bezpoœrednio z ³¹cza: https://sandmann.dotster.com/cwsdpmi/csdpmi7s.zip. Informacje o licencji znajduj¹ siê wewn¹trz katalogu CWSDPMI.
+
+W razie wszelkich problemów czy te¿ w¹tpliwoœci proszê o kontakt.
+
+--------
+Opis gry
+--------
+
+Koncentracja to prosta gra logiczna polegaj¹ca na ods³oniêciu tych samych par kart wykonuj¹c jak najmniejsz¹ liczbê kroków. Zosta³a ona napisana w jêzyku C i korzysta z biblioteki Allegro. Gra ta zosta³a stworzona jako zg³oszenie do jamu MS-TRES (https://itch.io/jam/ms-tres)!
+
+Minimalne wymagania sprzêtowe i systemowe: 
+
+* procesor o mocy 90 MHz lub szybszy; 
+
+* karta graficzna obs³uguj¹ca tryb 640x480 z 16-bitow¹ palet¹ kolorów (min. 1 MB pamiêci VRAM); 
+
+* 4 MB dostêpnej pamiêci RAM; 
+
+* 1,2 MB dostêpnego wolnego miejsca na dysku, w którym znajduje siê gra; 
+
+* system operacyjny MS-DOS 5.0 lub nowszy, FreeDOS albo system Windows z rodziny 9x; w przypadku Windows NT i nowszych zalecane u¿ycie emulatora DOSBox; 
+
+* mysz niewymagana, ale zalecana.
+
+---------
+Jak graæ?
+---------
+
+Aby uruchomiæ aplikacjê, nale¿y otworzyæ plik KONCENTR.EXE.
+
+Do wyboru s¹ trzy poziomy trudnoœci: 
+
+* ³atwy (14 kart), 
+
+* œredni (28 kart), 
+
+* trudny (52 karty).
+
+Rozgrywkê rozpoczynamy maj¹c wszystkie karty roz³o¿one koszulk¹ do góry. Aby odkryæ kartê, nale¿y klikn¹æ na ni¹ lewym przyciskiem myszy. Po odwróceniu drugiej karty nast¹pi sprawdzenie - je¿eli bêd¹ te same, to znikn¹ one ze sto³u, a w przeciwnym wypadku zostan¹ z powrotem zakryte. Niezale¿nie od skutku odkrycie pary kart dodaje 1 punkt - im mniej, tym lepiej.
+
+Jeœli mysz jest niedostêpna, mo¿emy skorzystaæ z klawiatury. Po naciœniêciu F1 pojawi siê w lewym górnym rogu ka¿dej z kart literka odpowiadaj¹ca klawiszowi, jaki trzeba nacisn¹æ w celu jej odkrycia.
+
+---------
+Opcje gry
+---------
+
+Aplikacjê mo¿na w³¹czyæ z dodatkowymi flagami, np. „koncentr /polish /nosound”. Dostêpne flagi: 
+
+* /nosound - wyklucza obs³ugê karty dŸwiêkowej. Gra bêdzie dzia³aæ bez dŸwiêku.
+
+* /polish - prze³¹cza jêzyk interfejsu na jêzyk polski od razu po uruchomieniu. Mo¿na go te¿ zmieniæ w trakcie dzia³ania gry.
+
+Gra pozwala równie¿ na wykorzystanie w³asnych skórek. Mo¿na zmieniæ wszystkie karty (CARD1.BMP-CARD26.BMP) oraz ich wspóln¹ koszulkê (CARDBACK.BMP). W przypadku braku jednego z plików zostanie wyœwietlony zgodny z ni¹ domyœlny obrazek. Obs³ugiwany jest wy³¹cznie format Windows Bitmap (BMP).
+
+--------------
+Znane problemy
+--------------
+
+Po w³¹czeniu gry w systemie Windows z rodziny 9x mog¹ wyst¹piæ g³oœne i nieprzyjemne trzeszczenia - dotyczy to g³ównie kart dŸwiêkowych Sound Blaster 16 VIBRA. Rozwi¹zaniem jest jedna z nastêpuj¹cych czynnoœci: 
+
+* Upewnienie siê, ¿e w tle nie jest uruchomiona ¿adna aplikacja u¿ywaj¹ca obecnie karty dŸwiêkowej.
+
+* Uruchomienie gry w trybie MS-DOS bez sesji Windows w tle, np. poprzez pozycjê „Tylko wiersz poleceñ” z menu rozruchowego Windows (klawisz F8) b¹dŸ z pomoc¹ dyskietki startowej.
+
+* Dodanie flagi /nosound zapobiegaj¹c¹ interakcji z kart¹ dŸwiêkow¹ do polecenia „koncentr”.
+
+-------------------
+Wykorzystane zasoby
+-------------------
+
+Grafika: 
+
+* Czcionka: wygenerowany plik PCX tablicy znaków czcionki „MS Sans Serif”, oryginalni autorzy: Huw D M Davies i Dmitry Timoshkov, licencja: LGPL-2.1-lub-wy¿sza (wiêcej informacji w pliku LICENCE.TXT wewn¹trz folderu FONT).
+
+* Przody kart: wyodrêbnione z kolekcji na stronie https://commons.wikimedia.org/wiki/File:English_pattern_playing_cards_deck_PLUS_CC0.svg, oryginalni autorzy: Dmitry Fomin i Loren Osborn, licencja: CC0.
+
+* Skórka DOGS: bazowana na zdjêciach z albumów na stronie https://www.flickr.com/photos/pecet_full/albums/72177720330063337/ oraz https://www.flickr.com/photos/pecet_full/albums/72177720335057058/, oryginalny autor: PeCeT_full, licencja: CC0.
+
+DŸwiêki: 
+
+* alarm.wav i ding.wav: https://opengameart.org/content/ui-sound-effects-button-clicks-user-feedback-notifications, autor: Robin Lamb, licencja: CC0.
+
+* playcard.wav: https://opengameart.org/content/card-game-sounds, oryginalny autor: HaelDB, licencja: CC0.
