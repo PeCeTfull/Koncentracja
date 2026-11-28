@@ -1,8 +1,8 @@
 **** Read Me - English ****
 
 Koncentracja 1.0
-Autor: PeCeT_full
-Strona WWW: https://www.pecetfull.pl
+Author: PeCeT_full
+Website: https://www.pecetfull.pl
 Copyright (c) by PeCeT_full 2026. Koncentracja is published under The MIT License. For more information, please refer to Licence.txt included with the application.
 This product includes CWSDPMI by CW Sandmann licensed under GPL-2.0-or-later. The r7 source distribution can be found at: https://sandmann.dotster.com/cwsdpmi/ or downloaded directly at: https://sandmann.dotster.com/cwsdpmi/csdpmi7s.zip. The licensing information is located inside the CWSDPMI directory.
 
