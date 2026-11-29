@@ -24,7 +24,7 @@ Minimal hardware and system requirements:
 
 * 1.2 MB of free disk space available where the game exists; 
 
-* MS-DOS 5.0 or newer, FreeDOS, FreeDOS or an operating system from Windows 9x family; DOSBox emulator recommended for Windows NT and newer; 
+* MS-DOS 5.0 or newer, FreeDOS or an operating system from Windows 9x family; DOSBox emulator recommended for Windows NT and newer; 
 
 * mouse not required but recommended.
 
